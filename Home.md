@@ -1,5 +1,13 @@
 Welcome to the nitinjagga.com wiki! 
 ==
++ [Categories and Tags](#categories-and-tags)
++ [Portfolio](#portfolio)
++ [Appearance](#appearance)
++ [Widgets](#widgets)
++ [Menus](#menus)
++ [Theme Options](#theme-options---not-recommended) 
+
+***
 
 Posts 
 --
