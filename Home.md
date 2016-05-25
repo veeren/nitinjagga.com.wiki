@@ -58,10 +58,19 @@ To create portfolio - Add description, Project details in right side panel and i
 #Appearance
 Widgets
 --
-*Content comes in right panel and footer area can be managed by widgets, its drag and drop feature you can use available widgets from left side*
+Content comes in right panel and footer area can be managed by widgets, its drag and drop feature you can use available widgets from left side.
 
 Menus
 --
+*you can create menus from pages, post categories and custom links*
+
+go to any of them find your link, select it and click add to menu, you can change the position by dragging it up down, to make it sub menu just drag little right under Top level menu.
+
+Custom link - *Add link and title, rest as above.*
+
+Theme Options - *Not Recommended*
+--
+There are several options for background images, fonts, link colors, blog styles, social links
 
 
  
