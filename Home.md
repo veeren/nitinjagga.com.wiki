@@ -70,7 +70,10 @@ Custom link - *Add link and title, rest as above.*
 
 Theme Options - *Not Recommended*
 --
-There are several options for background images, fonts, link colors, blog styles, social links
+There are several options for background images, fonts, link colors, blog styles, social links, footer settings and about your site.
+
+
+***
 
 
  
